@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Magical Pets Sanctuary</title>
+</head>
+<body>
+
+    <h1 class="title">Welcome To Your Magical Pet Sanctuary</h1>
+
+    <div class="adopting">
+        <button class="adopt" id="adopt">Adopt A New Pet </button>
+        <form id="form">
+            <label for="name">Name:</label>
+            <input id="name" type="text" required/>
+            <label for="type">Type:</label>
+            <select name="type" id="type" required>
+                <option value="">Type</option>
+                <option value="dragon">Dragon</option>
+                <option value="unicorn">Unicorn</option>
+                <option value="phoenix">Phoenix</option>
+                <option value="fairy">Fairy</option>
+                <option value="griffin">Griffin</option>
+            </select>
+            <label for="color">Color:</label>
+            <input id="color" type="text" required/>
+            <label for="description">Description :</label>
+            <textarea name="des" id="des"></textarea>
+            <button class="submit" id="submit">Submit</button>
+        </form>
+    </div>
+
+    <div id="library">
+        <!-- <div class="pet-card">
+            <h2 id="name">Rex</h2>
+            <p><strong>Type:</strong> <span id="type">Dog</span></p>
+            <p><strong>Color:</strong> <span id="color">Brown</span></p>
+            <p id="desc">A loyal dog who loves to play fetch.</p>
+            <button class="release">Release</button>
+        </div> -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

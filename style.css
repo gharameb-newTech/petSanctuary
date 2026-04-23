@@ -1,0 +1,20 @@
+.title{
+    justify-content: center;
+    justify-self: center;
+}
+.adopting {
+    display: flex;
+    justify-content: space-around;
+}
+form{
+    display: none;
+}
+#library{
+    margin-top: 30px;
+    display: grid
+}
+.pet-card{
+    border: 1px solid gray;
+    padding: 5px;
+
+}
